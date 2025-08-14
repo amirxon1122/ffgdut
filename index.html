@@ -1,0 +1,23 @@
+ <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitcoin Clicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="counter" id="counter">0</div>
+    <img src="./pngwing.com.png" alt="Bitcoin" id="bitcoin">
+    <script>
+        let count = 0;
+        const counter = document.getElementById('counter');
+        const bitcoin = document.getElementById('bitcoin');
+
+        bitcoin.addEventListener('click', () => {
+            count++;
+            counter.textContent = count;
+        });
+    </script>
+</body>
+</html>
